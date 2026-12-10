@@ -1,0 +1,7 @@
+Series,Prophet MAE,Prophet MAPE %,Baseline MAE,Baseline MAPE %,Error reduction %
+Company total,490941.4,6.0,1022020.9,13.8,52.0
+Store 1 (type c),329.7,7.5,377.5,9.0,12.7
+Store 2 (type a),566.9,11.3,482.6,9.4,-17.5
+Store 4 (type c),1093.0,10.4,989.4,9.7,-10.5
+Store 85 (type b),479.2,6.9,766.6,11.6,37.5
+Average of 4 stores,,9.0,,9.9,
